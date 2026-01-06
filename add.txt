@@ -1,0 +1,107 @@
+<!-- ================= QUALITY & SUSTAINABILITY SECTION ================= -->
+<section class="quality-section container py-5">
+
+    <div class="row align-items-center">
+
+        <!-- LEFT IMAGE -->
+        <div class="col-md-6">
+            <div class="quality-img">
+                <img src="assets/quality/quality.png" alt="Premium Quality">
+            </div>
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="col-md-6">
+
+            <h2 class="quality-title mb-3">Premium Quality. Ethical Craftsmanship.</h2>
+
+            <p class="quality-desc mb-4">
+                Every piece is crafted using responsibly sourced fabrics, sustainable stitching processes, 
+                and industry-grade quality checks — ensuring comfort, durability, and timeless style.
+            </p>
+
+            <div class="quality-features">
+
+                <div class="q-feature">
+                    <i class="bi bi-scissors"></i>
+                    <span>Handcrafted Tailoring</span>
+                </div>
+
+                <div class="q-feature">
+                    <i class="bi bi-feather"></i>
+                    <span>Comfort-First Fabrics</span>
+                </div>
+
+                <div class="q-feature">
+                    <i class="bi bi-recycle"></i>
+                    <span>Eco-Friendly Materials</span>
+                </div>
+
+                <div class="q-feature">
+                    <i class="bi bi-award"></i>
+                    <span>Premium Durability</span>
+                </div>
+
+                <a href="#" class="btn custom-btn">Book Design Appointment</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="home">
+    
+    <div class="swiper home-slider">
+        
+        <div class="swiper-wrapper">
+            <div class="swiper-slide slide">
+                <video class="bg-video" autoplay muted loop playsinline>
+                    <source src="assets/images/home-slider.mp4" type="video/mp4">
+                </video>
+                
+                <div class="content">
+                    <span>Crafted For Everyday Comfort</span>
+                    <h3>Premium Shirts. Tailored to Fit You Perfectly</h3>
+                    <a href="package.php" class="btn ">Shop Now</a>
+                </div>
+            </div>
+            
+            
+            
+            
+            <div class="swiper-slide slide" style="background-image:url('assets/images/home-slide-1.jpg')">
+                <div class="content">
+                    <span>Crafted For Everyday Comfort</span>
+                    <h3>Premium Formals. Tailored to Fit You Perfectly</h3>
+                    <a href="package.php" class="btn">Shop Now</a>
+                </div>
+            </div>
+            
+            <!-- <div class="swiper-slide slide" style="background-image:url('assets/images/home-slide-2.jpg')">
+                <div class="content">
+                    <span>Style That Moves With You</span>
+                    <h3>Explore the New Range of Modern Pants</h3>
+                    <a href="package.php" class="btn ">Shop Now</a>
+                </div>
+            </div> -->
+            
+        <div class="swiper-slide slide" style="background-image:url('assets/images/home-slide-3.jpg')">
+            <div class="content">
+                <span>Where Elegance Meets Precision</span>
+                <h3>Where Elegance Meets Precision</h3>
+                <a href="package.php" class="btn ">Shop Now</a>
+            </div>
+        </div>
+        
+    </div>
+    
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+    
+</div>
+
+</section>
